@@ -1,0 +1,148 @@
+name: Auto-Update GitHub & LeetCode Activity
+
+on:
+  push:
+    paths:
+      - ".github/workflows/update-profile.yml"
+  schedule:
+    - cron: "0 */2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Sync Repos, Commits & LeetCode Activity
+        env:
+          GH_USER: Mayyank04
+          LC_USER: Mayyank04
+        run: |
+          python3 - << 'EOF'
+          import json, os, re, urllib.request
+
+          gh_user = os.environ["GH_USER"]
+          lc_user = os.environ["LC_USER"]
+
+          # 1. Fetch latest created/updated repositories
+          repo_lines = []
+          try:
+              req = urllib.request.Request(
+                  f"https://api.github.com/users/{gh_user}/repos?sort=updated&per_page=10",
+                  headers={"User-Agent": "GitHub-Actions"}
+              )
+              with urllib.request.urlopen(req, timeout=15) as r:
+                  repos = json.loads(r.read().decode())
+              for rp in repos:
+                  if rp["name"] == gh_user:
+                      continue
+                  lang = rp.get("language") or "Code"
+                  repo_lines.append(
+                      f'        <li><a href="{rp["html_url"]}"><strong>{rp["name"]}</strong></a> <code>{lang}</code></li>'
+                  )
+                  if len(repo_lines) >= 5:
+                      break
+          except Exception as e:
+              print("Repos fetch warning:", e)
+
+          # 2. Fetch recent GitHub PushEvents
+          gh_lines = []
+          try:
+              req = urllib.request.Request(
+                  f"https://api.github.com/users/{gh_user}/events/public?per_page=30",
+                  headers={"User-Agent": "GitHub-Actions"}
+              )
+              with urllib.request.urlopen(req, timeout=15) as r:
+                  events = json.loads(r.read().decode())
+              seen_repos = set()
+              for ev in events:
+                  if ev.get("type") == "PushEvent":
+                      repo = ev["repo"]["name"]
+                      date = ev["created_at"][:10]
+                      if repo not in seen_repos:
+                          seen_repos.add(repo)
+                          gh_lines.append(
+                              f'        <li>Pushed to <a href="https://github.com/{repo}"><strong>{repo}</strong></a> <em>({date})</em></li>'
+                          )
+                      if len(gh_lines) >= 5:
+                          break
+          except Exception as e:
+              print("GitHub fetch warning:", e)
+
+          # 3. Fetch recent LeetCode Accepted submissions
+          lc_lines = []
+          try:
+              query = {
+                  "query": """
+                  query recentAcSubmissions($username: String!, $limit: Int!) {
+                    recentAcSubmissionList(username: $username, limit: $limit) {
+                      title
+                      titleSlug
+                    }
+                  }
+                  """,
+                  "variables": {"username": lc_user, "limit": 5},
+              }
+              req = urllib.request.Request(
+                  "https://leetcode.com/graphql",
+                  data=json.dumps(query).encode(),
+                  headers={"Content-Type": "application/json", "User-Agent": "Mozilla/5.0"},
+              )
+              with urllib.request.urlopen(req, timeout=15) as r:
+                  data = json.loads(r.read().decode())
+              for sub in data.get("data", {}).get("recentAcSubmissionList", [])[:5]:
+                  title = sub["title"]
+                  slug = sub["titleSlug"]
+                  lc_lines.append(
+                      f'        <li><a href="https://leetcode.com/problems/{slug}/"><strong>{title}</strong></a></li>'
+                  )
+          except Exception as e:
+              print("LeetCode fetch warning:", e)
+
+          with open("README.md", "r", encoding="utf-8") as f:
+              readme = f.read()
+
+          if repo_lines:
+              repo_block = "<!--START_SECTION:latest_repos-->\n      <ul>\n" + "\n".join(repo_lines) + "\n      </ul>\n      <!--END_SECTION:latest_repos-->"
+              readme = re.sub(
+                  r"<!--START_SECTION:latest_repos-->.*?<!--END_SECTION:latest_repos-->",
+                  repo_block,
+                  readme,
+                  flags=re.DOTALL,
+              )
+
+          if gh_lines:
+              gh_block = "<!--START_SECTION:github_activity-->\n      <ul>\n" + "\n".join(gh_lines) + "\n      </ul>\n      <!--END_SECTION:github_activity-->"
+              readme = re.sub(
+                  r"<!--START_SECTION:github_activity-->.*?<!--END_SECTION:github_activity-->",
+                  gh_block,
+                  readme,
+                  flags=re.DOTALL,
+              )
+
+          if lc_lines:
+              lc_block = "<!--START_SECTION:leetcode_activity-->\n      <ul>\n" + "\n".join(lc_lines) + "\n      </ul>\n      <!--END_SECTION:leetcode_activity-->"
+              readme = re.sub(
+                  r"<!--START_SECTION:leetcode_activity-->.*?<!--END_SECTION:leetcode_activity-->",
+                  lc_block,
+                  readme,
+                  flags=re.DOTALL,
+              )
+
+          with open("README.md", "w", encoding="utf-8") as f:
+              f.write(readme)
+          EOF
+
+      - name: Commit & Push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git diff --quiet && exit 0
+          git add README.md
+          git commit -m "chore: auto-sync repos, commits & LeetCode activity"
+          git push
