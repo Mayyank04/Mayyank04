@@ -229,8 +229,9 @@
       <ul>
         <li><a href="https://github.com/Mayyank04/ecomm-clothes"><strong>ecomm-clothes</strong></a> <code>TypeScript</code></li>
         <li><a href="https://github.com/Mayyank04/VYUH"><strong>VYUH</strong></a> <code>Python</code></li>
-        <li><a href="https://github.com/Mayyank04/Secure-Personal-Finance-Management-2.0"><strong>AegisFinance</strong></a> <code>TypeScript</code></li>
+        <li><a href="https://github.com/Mayyank04/Secure-Personal-Finance-Management-2.0"><strong>Secure-Personal-Finance-Management-2.0</strong></a> <code>TypeScript</code></li>
         <li><a href="https://github.com/Mayyank04/Nexbus"><strong>Nexbus</strong></a> <code>TypeScript</code></li>
+        <li><a href="https://github.com/Mayyank04/kaamsetu"><strong>kaamsetu</strong></a> <code>JavaScript</code></li>
       </ul>
       <!--END_SECTION:latest_repos-->
     </td>
@@ -239,8 +240,9 @@
       <!--START_SECTION:github_activity-->
       <ul>
         <li>Pushed to <a href="https://github.com/Mayyank04/VYUH"><strong>Mayyank04/VYUH</strong></a> <em>(2026-12-07)</em></li>
-        <li>Pushed to <a href="https://github.com/Mayyank04/ecomm-clothes"><strong>Mayyank04/ecomm-clothes</strong></a></li>
-        <li>Pushed to <a href="https://github.com/Mayyank04/Secure-Personal-Finance-Management-2.0"><strong>Mayyank04/Secure-Personal-Finance-Management-2.0</strong></a></li>
+        <li>Pushed to <a href="https://github.com/Mayyank04/new"><strong>Mayyank04/new</strong></a> <em>(2026-12-06)</em></li>
+        <li>Pushed to <a href="https://github.com/Mayyank04/Secure-Personal-Finance-Management-2.0"><strong>Mayyank04/Secure-Personal-Finance-Management-2.0</strong></a> <em>(2026-12-03)</em></li>
+        <li>Pushed to <a href="https://github.com/Mayyank04/kaamsetu"><strong>Mayyank04/kaamsetu</strong></a> <em>(2026-11-30)</em></li>
       </ul>
       <!--END_SECTION:github_activity-->
     </td>
