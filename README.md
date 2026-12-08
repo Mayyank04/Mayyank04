@@ -10,6 +10,9 @@
 
 <!-- HR & RECRUITER QUICK-ACTION BAR -->
 <p>
+  <a href="https://mayyank04-portfolio.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" height="26" alt="Portfolio" />
+  </a>
   <a href="https://www.linkedin.com/in/mayank-gautam-604b42335/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="26" alt="LinkedIn" />
   </a>
@@ -39,6 +42,7 @@
   "name": "Mayank Gautam",
   "role": "B.Tech CSE (2024 – 2028) · IILM University, Greater Noida",
   "status": "Open for Internships",
+  "portfolio": "https://mayyank04-portfolio.vercel.app/",
   "interests": ["Backend Systems", "Data & Analytics", "Applied AI", "Full-Stack Web"],
   "contact": "mayyank.gautam@gmail.com"
 }
@@ -203,21 +207,21 @@
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mayyank04&theme=tokyonight" width="84%" alt="Mayyank04 Profile Summary" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mayyank04&theme=tokyonight&v=2026120821" width="84%" alt="Mayyank04 Profile Summary" />
 
 <p align="center">
-  <img src="https://github-readme-stats-salesp07.vercel.app/api?username=Mayyank04&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=22D3EE&text_color=E2E8F0&rank_icon=github" width="41%" alt="Mayyank04 GitHub Stats" />
-  <img src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=Mayyank04&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=E2E8F0" width="41%" alt="Mayyank04 Top Languages" />
+  <img src="https://github-readme-stats-salesp07.vercel.app/api?username=Mayyank04&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=22D3EE&text_color=E2E8F0&rank_icon=github&v=2026120821" width="41%" alt="Mayyank04 GitHub Stats" />
+  <img src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=Mayyank04&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=E2E8F0&v=2026120821" width="41%" alt="Mayyank04 Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Mayyank04&theme=tokyonight&hide_border=true&background=0D1117&stroke=1E293B&ring=38BDF8&fire=22D3EE&currStreakLabel=38BDF8" width="41%" alt="Mayyank04 Streak Stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Mayyank04&theme=tokyonight&utcOffset=5.5" width="41%" alt="Mayyank04 Productive Time (IST)" />
+  <img src="https://streak-stats.demolab.com?user=Mayyank04&theme=tokyonight&hide_border=true&background=0D1117&stroke=1E293B&ring=38BDF8&fire=22D3EE&currStreakLabel=38BDF8&v=2026120821" width="41%" alt="Mayyank04 Streak Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Mayyank04&theme=tokyonight&utcOffset=5.5&v=2026120821" width="41%" alt="Mayyank04 Productive Time (IST)" />
 </p>
 
 <p align="center">
   <a href="https://leetcode.com/u/Mayyank04/">
-    <img src="https://leetcard.jacoblin.cool/Mayyank04?theme=dark&font=JetBrains%20Mono&ext=heatmap" width="54%" alt="Mayyank04 LeetCode Stats & Heatmap" />
+    <img src="https://leetcard.jacoblin.cool/Mayyank04?theme=dark&font=JetBrains%20Mono&ext=heatmap&v=2026120821" width="54%" alt="Mayyank04 LeetCode Stats & Heatmap" />
   </a>
 </p>
 
@@ -229,9 +233,8 @@
       <ul>
         <li><a href="https://github.com/Mayyank04/ecomm-clothes"><strong>ecomm-clothes</strong></a> <code>TypeScript</code></li>
         <li><a href="https://github.com/Mayyank04/VYUH"><strong>VYUH</strong></a> <code>Python</code></li>
-        <li><a href="https://github.com/Mayyank04/Secure-Personal-Finance-Management-2.0"><strong>Secure-Personal-Finance-Management-2.0</strong></a> <code>TypeScript</code></li>
+        <li><a href="https://github.com/Mayyank04/Secure-Personal-Finance-Management-2.0"><strong>AegisFinance</strong></a> <code>TypeScript</code></li>
         <li><a href="https://github.com/Mayyank04/Nexbus"><strong>Nexbus</strong></a> <code>TypeScript</code></li>
-        <li><a href="https://github.com/Mayyank04/kaamsetu"><strong>kaamsetu</strong></a> <code>JavaScript</code></li>
       </ul>
       <!--END_SECTION:latest_repos-->
     </td>
@@ -240,9 +243,8 @@
       <!--START_SECTION:github_activity-->
       <ul>
         <li>Pushed to <a href="https://github.com/Mayyank04/VYUH"><strong>Mayyank04/VYUH</strong></a> <em>(2026-12-07)</em></li>
-        <li>Pushed to <a href="https://github.com/Mayyank04/new"><strong>Mayyank04/new</strong></a> <em>(2026-12-06)</em></li>
-        <li>Pushed to <a href="https://github.com/Mayyank04/Secure-Personal-Finance-Management-2.0"><strong>Mayyank04/Secure-Personal-Finance-Management-2.0</strong></a> <em>(2026-12-03)</em></li>
-        <li>Pushed to <a href="https://github.com/Mayyank04/kaamsetu"><strong>Mayyank04/kaamsetu</strong></a> <em>(2026-11-30)</em></li>
+        <li>Pushed to <a href="https://github.com/Mayyank04/ecomm-clothes"><strong>Mayyank04/ecomm-clothes</strong></a></li>
+        <li>Pushed to <a href="https://github.com/Mayyank04/Secure-Personal-Finance-Management-2.0"><strong>Mayyank04/Secure-Personal-Finance-Management-2.0</strong></a></li>
       </ul>
       <!--END_SECTION:github_activity-->
     </td>
