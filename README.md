@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- COMPACT FUTURISTIC HEADER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:060913,40:0f172a,80:1e1b4b,100:0891b2&height=145&section=header&text=MAYANK%20GAUTAM&fontSize=38&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=Backend%20Engineering%20%E2%80%A2%20Data%20Science%20%E2%80%A2%20Explainable%20AI&descAlignY=62&descSize=14" width="92%" alt="Mayank Gautam Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:060913,40:0f172a,80:1e1b4b,100:0891b2&height=145&section=header&text=MAYANK%20GAUTAM&fontSize=38&fontColor=F8FAFC&animation=fadeIn&fontAlignY=34&desc=Backend%20Engineering%20%E2%80%A2%20Data%20Science%20%E2%80%A2%20Explainable%20AI&descAlignY=54&descSize=14" width="92%" alt="Mayank Gautam Banner" />
 
 <!-- COMPACT TYPING SUBTITLE -->
 <a href="https://github.com/Mayyank04">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=640&height=34&lines=B.Tech+CSE+'28+%40+IILM+University+%7C+Data+Science+%26+Backend+Dev;FastAPI+%E2%80%A2+PostgreSQL+%2F+PostGIS+%E2%80%A2+XGBoost+%E2%80%A2+LightGBM+%E2%80%A2+TreeSHAP;Open+to+Software+Engineering+%26+Data+Science+Internships" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=640&height=34&lines=B.Tech+CSE+'28+%40+IILM+University;Open+for+Internships+%26+Client+Projects" alt="Typing SVG" />
 </a>
 
 <!-- HR & RECRUITER QUICK-ACTION BAR -->
@@ -37,14 +37,15 @@
 ```json
 {
   "name": "Mayank Gautam",
-  "education": "B.Tech in Computer Science & Engineering (2024 – 2028) @ IILM University, Greater Noida",
-  "focus": ["Backend Engineering", "Data Science", "Explainable AI (XAI)", "Database-Backed Systems"],
-  "availability": "Seeking Software Engineering / Data Science Internships & Client Projects",
-  "email": "mayyank.gautam@gmail.com"
+  "role": "B.Tech CSE (2024 – 2028) · IILM University, Greater Noida",
+  "status": "Open for Internships",
+  "interests": ["Backend Systems", "Data & Analytics", "Applied AI", "Full-Stack Web"],
+  "contact": "mayyank.gautam@gmail.com"
 }
 ```
 
-Computer Science undergraduate specializing in **Data Science** and **Backend Development**. Experienced in designing **REST APIs (FastAPI)**, **PostgreSQL/PostGIS** data models, and **Explainable AI pipelines (XGBoost, LightGBM, TreeSHAP)** for financial risk, security, and geospatial intelligence.
+> **Building reliable, data-driven products from database to interface.**  
+> Computer Science undergraduate focused on clean backend architecture, practical machine learning, and modern web applications—actively **open for internships** and impactful engineering work.
 
 ---
 
@@ -215,10 +216,6 @@ Computer Science undergraduate specializing in **Data Science** and **Backend De
 </p>
 
 <p align="center">
-  <img src="./github-heatmap.svg" width="84%" alt="Mayyank04 GitHub Contribution Heatmap" />
-</p>
-
-<p align="center">
   <a href="https://leetcode.com/u/Mayyank04/">
     <img src="https://leetcard.jacoblin.cool/Mayyank04?theme=dark&font=JetBrains%20Mono&ext=heatmap" width="54%" alt="Mayyank04 LeetCode Stats & Heatmap" />
   </a>
@@ -226,22 +223,37 @@ Computer Science undergraduate specializing in **Data Science** and **Backend De
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3>Recent GitHub Commits (Auto-Synced)</h3>
+    <td width="33%" valign="top">
+      <h4>Latest Repositories</h4>
+      <!--START_SECTION:latest_repos-->
+      <ul>
+        <li><a href="https://github.com/Mayyank04/ecomm-clothes"><strong>ecomm-clothes</strong></a> <code>TypeScript</code></li>
+        <li><a href="https://github.com/Mayyank04/VYUH"><strong>VYUH</strong></a> <code>Python</code></li>
+        <li><a href="https://github.com/Mayyank04/Secure-Personal-Finance-Management-2.0"><strong>AegisFinance</strong></a> <code>TypeScript</code></li>
+        <li><a href="https://github.com/Mayyank04/Nexbus"><strong>Nexbus</strong></a> <code>TypeScript</code></li>
+      </ul>
+      <!--END_SECTION:latest_repos-->
+    </td>
+    <td width="33%" valign="top">
+      <h4>Recent GitHub Commits</h4>
       <!--START_SECTION:github_activity-->
-- Pushed to <a href="https://github.com/Mayyank04/VYUH"><strong>Mayyank04/VYUH</strong></a> <em>(2026-12-07)</em>
-- Pushed to <a href="https://github.com/Mayyank04/ecomm-clothes"><strong>Mayyank04/ecomm-clothes</strong></a>
-- Pushed to <a href="https://github.com/Mayyank04/Secure-Personal-Finance-Management-2.0"><strong>Mayyank04/Secure-Personal-Finance-Management-2.0</strong></a>
+      <ul>
+        <li>Pushed to <a href="https://github.com/Mayyank04/VYUH"><strong>Mayyank04/VYUH</strong></a> <em>(2026-12-07)</em></li>
+        <li>Pushed to <a href="https://github.com/Mayyank04/ecomm-clothes"><strong>Mayyank04/ecomm-clothes</strong></a></li>
+        <li>Pushed to <a href="https://github.com/Mayyank04/Secure-Personal-Finance-Management-2.0"><strong>Mayyank04/Secure-Personal-Finance-Management-2.0</strong></a></li>
+      </ul>
       <!--END_SECTION:github_activity-->
     </td>
-    <td width="50%" valign="top">
-      <h3>Recent LeetCode Accepted (Auto-Synced)</h3>
+    <td width="34%" valign="top">
+      <h4>Recent LeetCode Accepted</h4>
       <!--START_SECTION:leetcode_activity-->
-- <a href="https://leetcode.com/problems/online-stock-span/"><strong>Online Stock Span</strong></a>
-- <a href="https://leetcode.com/problems/min-stack/"><strong>Min Stack</strong></a>
-- <a href="https://leetcode.com/problems/design-circular-queue/"><strong>Design Circular Queue</strong></a>
-- <a href="https://leetcode.com/problems/number-of-recent-calls/"><strong>Number of Recent Calls</strong></a>
-- <a href="https://leetcode.com/problems/make-the-string-great/"><strong>Make The String Great</strong></a>
+      <ul>
+        <li><a href="https://leetcode.com/problems/online-stock-span/"><strong>Online Stock Span</strong></a></li>
+        <li><a href="https://leetcode.com/problems/min-stack/"><strong>Min Stack</strong></a></li>
+        <li><a href="https://leetcode.com/problems/design-circular-queue/"><strong>Design Circular Queue</strong></a></li>
+        <li><a href="https://leetcode.com/problems/number-of-recent-calls/"><strong>Number of Recent Calls</strong></a></li>
+        <li><a href="https://leetcode.com/problems/make-the-string-great/"><strong>Make The String Great</strong></a></li>
+      </ul>
       <!--END_SECTION:leetcode_activity-->
     </td>
   </tr>
