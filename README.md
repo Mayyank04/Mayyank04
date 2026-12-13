@@ -231,11 +231,11 @@
       <h4>Latest Repositories</h4>
       <!--START_SECTION:latest_repos-->
       <ul>
+        <li><a href="https://github.com/Mayyank04/lostlink"><strong>lostlink</strong></a> <code>TypeScript</code></li>
         <li><a href="https://github.com/Mayyank04/ecomm-clothes"><strong>ecomm-clothes</strong></a> <code>TypeScript</code></li>
         <li><a href="https://github.com/Mayyank04/VYUH"><strong>VYUH</strong></a> <code>Python</code></li>
         <li><a href="https://github.com/Mayyank04/Secure-Personal-Finance-Management-2.0"><strong>Secure-Personal-Finance-Management-2.0</strong></a> <code>TypeScript</code></li>
         <li><a href="https://github.com/Mayyank04/Nexbus"><strong>Nexbus</strong></a> <code>TypeScript</code></li>
-        <li><a href="https://github.com/Mayyank04/kaamsetu"><strong>kaamsetu</strong></a> <code>JavaScript</code></li>
       </ul>
       <!--END_SECTION:latest_repos-->
     </td>
