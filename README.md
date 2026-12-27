@@ -243,8 +243,8 @@
       <h4>Recent GitHub Commits</h4>
       <!--START_SECTION:github_activity-->
       <ul>
-        <li>Pushed to <a href="https://github.com/Mayyank04/lostlink"><strong>Mayyank04/lostlink</strong></a> <em>(2026-12-26)</em></li>
         <li>Pushed to <a href="https://github.com/Mayyank04/roblox-animation"><strong>Mayyank04/roblox-animation</strong></a> <em>(2026-12-26)</em></li>
+        <li>Pushed to <a href="https://github.com/Mayyank04/lostlink"><strong>Mayyank04/lostlink</strong></a> <em>(2026-12-26)</em></li>
       </ul>
       <!--END_SECTION:github_activity-->
     </td>
