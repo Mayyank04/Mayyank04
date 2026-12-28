@@ -231,11 +231,11 @@
       <h4>Latest Repositories</h4>
       <!--START_SECTION:latest_repos-->
       <ul>
+        <li><a href="https://github.com/Mayyank04/DSA-everyday"><strong>DSA-everyday</strong></a> <code>C++</code></li>
         <li><a href="https://github.com/Mayyank04/kaamsetu"><strong>kaamsetu</strong></a> <code>TypeScript</code></li>
         <li><a href="https://github.com/Mayyank04/roblox-animation"><strong>roblox-animation</strong></a> <code>Python</code></li>
         <li><a href="https://github.com/Mayyank04/roblox-builder"><strong>roblox-builder</strong></a> <code>Luau</code></li>
         <li><a href="https://github.com/Mayyank04/lostlink"><strong>lostlink</strong></a> <code>TypeScript</code></li>
-        <li><a href="https://github.com/Mayyank04/ecomm-clothes"><strong>ecomm-clothes</strong></a> <code>TypeScript</code></li>
       </ul>
       <!--END_SECTION:latest_repos-->
     </td>
@@ -243,8 +243,9 @@
       <h4>Recent GitHub Commits</h4>
       <!--START_SECTION:github_activity-->
       <ul>
+        <li>Pushed to <a href="https://github.com/Mayyank04/kaamsetu"><strong>Mayyank04/kaamsetu</strong></a> <em>(2026-12-28)</em></li>
+        <li>Pushed to <a href="https://github.com/Mayyank04/roblox-animation"><strong>Mayyank04/roblox-animation</strong></a> <em>(2026-12-27)</em></li>
         <li>Pushed to <a href="https://github.com/Mayyank04/lostlink"><strong>Mayyank04/lostlink</strong></a> <em>(2026-12-26)</em></li>
-        <li>Pushed to <a href="https://github.com/Mayyank04/roblox-animation"><strong>Mayyank04/roblox-animation</strong></a> <em>(2026-12-26)</em></li>
       </ul>
       <!--END_SECTION:github_activity-->
     </td>
