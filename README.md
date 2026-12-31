@@ -243,8 +243,9 @@
       <h4>Recent GitHub Commits</h4>
       <!--START_SECTION:github_activity-->
       <ul>
-        <li>Pushed to <a href="https://github.com/Mayyank04/kaamsetu"><strong>Mayyank04/kaamsetu</strong></a> <em>(2026-12-30)</em></li>
+        <li>Pushed to <a href="https://github.com/Mayyank04/Secure-Personal-Finance-Management-2.0"><strong>Mayyank04/Secure-Personal-Finance-Management-2.0</strong></a> <em>(2026-12-30)</em></li>
         <li>Pushed to <a href="https://github.com/Mayyank04/roblox-animation"><strong>Mayyank04/roblox-animation</strong></a> <em>(2026-12-30)</em></li>
+        <li>Pushed to <a href="https://github.com/Mayyank04/kaamsetu"><strong>Mayyank04/kaamsetu</strong></a> <em>(2026-12-30)</em></li>
       </ul>
       <!--END_SECTION:github_activity-->
     </td>
